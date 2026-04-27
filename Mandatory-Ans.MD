@@ -7,7 +7,7 @@
 
 Hi, thanks for the opportunity.  
 
-I’m Naveen Thrukapally, and I have around 4 years of experience as a DevOps Engineer, focusing on building scalable and automated deployment systems.
+I’m CloudOps, and I have around 4 years of experience as a DevOps Engineer, focusing on building scalable and automated deployment systems.
 
 In my current role, I work extensively with Docker and Kubernetes, where I containerize applications and manage production deployments, helping improve scalability and maintain high availability.
 
